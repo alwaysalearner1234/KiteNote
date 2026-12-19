@@ -1,5 +1,5 @@
-/* Zero-Signal Lesson Packager Service Worker (Tier 2 Offline Shell) */
-const CACHE_NAME = 'zero-signal-shell-v1';
+/* KiteNote Service Worker (Tier 2 Offline Shell) */
+const CACHE_NAME = 'kitenote-shell-v1';
 const CORE_ASSETS = [
   '/',
   '/index.html',

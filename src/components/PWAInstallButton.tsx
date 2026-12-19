@@ -56,7 +56,7 @@ export function PWAInstallButton() {
               <ol className="mt-3 space-y-2 text-sm text-[#4B5666] list-decimal list-inside">
                 <li>Tap the Share button in the Safari toolbar.</li>
                 <li>Scroll down and choose Add to Home Screen.</li>
-                <li>Open Zero-Signal offline anytime from your home screen.</li>
+                <li>Open KiteNote offline anytime from your home screen.</li>
               </ol>
               <button
                 type="button"

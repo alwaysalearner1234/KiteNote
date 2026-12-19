@@ -40,7 +40,7 @@ export function compileLessonPackage(lesson: LessonPackage): CompiledLessonResul
     summary: lesson.summary.trim(),
     attribution:
       lesson.attribution.trim() ||
-      'Open Educational Resource compiled with Zero-Signal Lesson Packager.',
+      'Open Educational Resource compiled with KiteNote.',
     chunks: lesson.chunks.filter((c) => c.heading.trim() || c.body.trim()),
     vocabulary: lesson.vocabulary.filter((v) => v.term.trim() || v.definition.trim()),
     quiz: lesson.quiz.filter((q) => q.question.trim()),
@@ -219,7 +219,7 @@ footer.attr{margin-top:2rem;padding-top:1rem;border-top:1px solid var(--line);fo
 
   <footer class="attr">
     <p style="margin:0 0 .35rem"><strong>License &amp; Attribution:</strong> ${escapeHtml(normalized.attribution)}</p>
-    <p style="margin:0">Compiled with Zero-Signal Lesson Packager · Keyboard: ←/→ or P/N navigate · R read aloud · Space pause/resume · 1–4 answer quiz</p>
+    <p style="margin:0">Compiled with KiteNote · Keyboard: ←/→ or P/N navigate · R read aloud · Space pause/resume · 1–4 answer quiz</p>
   </footer>
 </div>
 

@@ -23,7 +23,7 @@ export const SAMPLE_LESSONS: LessonPackage[] = [
     summary:
       'Green plants use sunlight, water, and air to make their own food. This process gives plants energy and releases fresh oxygen into the air.',
     attribution:
-      'Synthetic open educational sample written for Zero-Signal Lesson Packager. Licensed under CC BY 4.0 — free to retain, reuse, revise, remix, and redistribute with credit.',
+      'Synthetic open educational sample written for KiteNote. Licensed under CC BY 4.0 — free to retain, reuse, revise, remix, and redistribute with credit.',
     chunks: [
       {
         id: 'photo-1',
@@ -141,7 +141,7 @@ export const SAMPLE_LESSONS: LessonPackage[] = [
     summary:
       'A fraction shows equal parts of one whole item, like slices of bread or minutes in an hour. You can read every fraction by looking at its top and bottom numbers.',
     attribution:
-      'Synthetic open educational sample written for Zero-Signal Lesson Packager. Licensed under CC BY 4.0.',
+      'Synthetic open educational sample written for KiteNote. Licensed under CC BY 4.0.',
     chunks: [
       {
         id: 'frac-1',
@@ -243,7 +243,7 @@ export const SAMPLE_LESSONS: LessonPackage[] = [
     summary:
       'Clean drinking water protects communities from illness. Simple layered filters remove visible dirt first, and boiling or disinfection kills tiny germs.',
     attribution:
-      'Synthetic open educational sample written for Zero-Signal Lesson Packager. Licensed under CC BY 4.0.',
+      'Synthetic open educational sample written for KiteNote. Licensed under CC BY 4.0.',
     chunks: [
       {
         id: 'water-1',

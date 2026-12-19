@@ -28,7 +28,7 @@ export function AccessibilityView({
       const text = await file.text();
       const parsed = JSON.parse(text) as Partial<LessonPackage>;
       if (!parsed.title || !Array.isArray(parsed.chunks) || !Array.isArray(parsed.quiz)) {
-        setMessage('That file does not match the Zero-Signal lesson schema.');
+        setMessage('That file does not match the KiteNote lesson schema.');
         return;
       }
       onImportJson({

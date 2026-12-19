@@ -67,7 +67,7 @@ export default function App() {
       story: 'Before & After Comparison',
       accessibility: 'Accessibility & Schema',
     };
-    document.title = `${viewTitles[view]} — Zero-Signal Lesson Packager`;
+    document.title = `${viewTitles[view]} — KiteNote`;
   }, [view, lesson.title]);
 
   // Debounced auto-save to IndexedDB so work survives refreshes or power cuts
@@ -167,7 +167,7 @@ export default function App() {
             onClick={() => navigate('builder')}
             className="font-display text-lg font-bold tracking-tight text-[#151A22] hover:text-[#0B4F8A] transition-colors whitespace-nowrap shrink-0"
           >
-            Zero-Signal
+            KiteNote
           </button>
 
           {/* Zone 2: 4 single-line text nav links */}
@@ -295,7 +295,7 @@ export default function App() {
       {/* Quiet Editorial Footer */}
       <footer className="no-print border-t border-[#DCE2EA] bg-white mt-12">
         <div className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 text-xs text-[#4B5666]">
-          <p>Zero-Signal Lesson Packager · Open Educational Resources · Built for offline-first learning</p>
+          <p>KiteNote · Open Educational Resources · Built for offline-first learning</p>
           <div className="flex flex-wrap items-center gap-4">
             <button type="button" onClick={() => navigate('story')} className="hover:text-[#0B4F8A]">
               Before &amp; After

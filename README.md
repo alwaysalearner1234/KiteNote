@@ -1,4 +1,4 @@
-# Zero-Signal Lesson Packager
+# KiteNote
 
 **Turn open educational material into a single, accessible HTML lesson under 100 KB that works anywhere — even with zero internet connection.**
 
@@ -10,7 +10,7 @@ Built for **AccessED Hacks** (anchored in the **Connect** and **Afford** doors, 
 
 Learners on throttled mobile networks, metered data plans, or shared devices often lose access mid-lesson when a cloud learning page stalls on remote scripts, fonts, or API calls.
 
-| | Before (Standard Cloud Worksheet) | After (Zero-Signal Exported Lesson) |
+| | Before (Standard Cloud Worksheet) | After (KiteNote Exported Lesson) |
 | --- | --- | --- |
 | **File delivery** | Multi-megabyte page depending on live Wi-Fi or 4G | One self-contained `.html` file (`~37–38 KB`), shared once via Bluetooth, USB, or messaging app |
 | **When signal drops** | Endless loading spinner; practice stops | Instant local load; reading, audio, and quiz continue working |
@@ -39,7 +39,7 @@ Every exported `<lesson-slug>.html` file embeds its CSS, vanilla JavaScript runn
 - **In-app sandboxed preview:** Test the actual compiled HTML file directly inside a sandboxed `<iframe>` before downloading.
 
 ### 3. Before & After Simulator & Accessibility Inspector
-- **Signal-drop simulator:** Toggle between connected and airplane mode side by side to compare a stalling cloud worksheet against the running Zero-Signal lesson.
+- **Signal-drop simulator:** Toggle between connected and airplane mode side by side to compare a stalling cloud worksheet against the running KiteNote lesson.
 - **Schema & backup tools:** Inspect the live lesson JSON, export/import `.json` backups, check Service Worker & IndexedDB status, and clear saved student quiz scores.
 
 ---

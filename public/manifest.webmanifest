@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "Zero-Signal Lesson Packager",
-  "short_name": "Zero-Signal",
+  "name": "KiteNote",
+  "short_name": "KiteNote",
   "description": "Offline-first lesson compiler that exports accessible reading chunks, vocabulary cards, audio read-aloud, and quizzes as a single HTML file under 100 KB.",
   "start_url": "/",
   "scope": "/",

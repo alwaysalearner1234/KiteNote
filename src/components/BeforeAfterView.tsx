@@ -110,7 +110,7 @@ export function BeforeAfterView({
         {/* AFTER */}
         <div className="rounded-xl border border-[#0B4F8A]/40 bg-white p-6 flex flex-col">
           <div className="flex items-center justify-between gap-2 pb-4 border-b border-[#DCE2EA]">
-            <h2 className="text-lg font-semibold text-[#151A22]">After: Zero-Signal Lesson File</h2>
+            <h2 className="text-lg font-semibold text-[#151A22]">After: KiteNote Lesson File</h2>
             <span className="text-xs font-mono text-[#166534] tabular-nums">
               {formatBytes(compiled.bytes)} · 0 requests
             </span>
