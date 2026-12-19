@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Zero-Signal Lesson Packager">
+  <rect width="128" height="128" rx="26" fill="#0B4F8A" />
+  <rect x="20" y="30" width="40" height="68" rx="5" fill="none" stroke="#F8FAFC" stroke-width="6" />
+  <rect x="68" y="30" width="40" height="68" rx="5" fill="none" stroke="#F8FAFC" stroke-width="6" />
+  <line x1="64" y1="32" x2="64" y2="96" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round" />
+  <line x1="30" y1="48" x2="50" y2="48" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round" />
+  <line x1="30" y1="62" x2="50" y2="62" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round" />
+  <line x1="30" y1="76" x2="43" y2="76" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round" />
+  <line x1="78" y1="48" x2="98" y2="48" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round" />
+  <line x1="78" y1="62" x2="98" y2="62" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round" />
+  <line x1="78" y1="76" x2="91" y2="76" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round" />
+  <circle cx="99" cy="29" r="10" fill="#F59E0B" />
+</svg>

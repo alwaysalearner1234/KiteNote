@@ -1,0 +1,6 @@
+{
+  "name": "Zero-Signal Lesson Packager",
+  "description": "Offline-first, WCAG 2.1 and COGA-aligned lesson compiler that packages open educational reading chunks, vocabulary cards, audio read-aloud, and quizzes into a single self-contained HTML file under 100 KB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

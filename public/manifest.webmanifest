@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "Zero-Signal Lesson Packager",
+  "short_name": "Zero-Signal",
+  "description": "Offline-first lesson compiler that exports accessible reading chunks, vocabulary cards, audio read-aloud, and quizzes as a single HTML file under 100 KB.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#0B4F8A",
+  "background_color": "#F7F8FA",
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
